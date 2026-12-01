@@ -1,4 +1,29 @@
 - commits:
+    - subject: Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4
+      hash: 329140ec01bcc5ccad69afc17ee40844d9453e4f
+      body: Update balena-yocto-scripts
+      footer:
+        Changelog-entry: Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4
+        changelog-entry: Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4
+      author: balena-renovate[bot]
+      nested:
+        - commits:
+            - subject: Update @balena/contrato to ^0.18.0
+              hash: 5910876d512b9ac22f62424b8142a98288e46e4e
+              body: |
+                Update @balena/contrato from 0.6.5 to 0.18.3
+              footer:
+                Change-type: patch
+                change-type: patch
+              author: balena-renovate[bot]
+              nested: []
+          version: balena-yocto-scripts-1.44.6
+          title: ""
+          date: 2026-11-30T15:06:10.461Z
+  version: 9.1.2+rev4
+  title: ""
+  date: 2026-12-01T11:47:17.343Z
+- commits:
     - subject: Update balena-yocto-scripts to d747b3b055f7db08aca18af0ad0eed9a3443e9f8
       hash: 79197e49b1539f71565ba7bc697fbc3cdd52a930
       body: Update balena-yocto-scripts
