@@ -1,4 +1,16 @@
 - commits:
+    - subject: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+      hash: fce97ad9eaa7377b2e5cedc791d70b467b7e32e6
+      body: Update layers/poky
+      footer:
+        Changelog-entry: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+        changelog-entry: Update layers/poky to 0096c7084e2bcfb9f136e827a7fe94920744ac6a
+      author: balena-renovate[bot]
+      nested: []
+  version: 9.1.2+rev5
+  title: ""
+  date: 2026-12-04T12:31:48.110Z
+- commits:
     - subject: Update balena-yocto-scripts to 7a8c2e5810a4ae24911c5324ba8f82c6a90dd8d4
       hash: 329140ec01bcc5ccad69afc17ee40844d9453e4f
       body: Update balena-yocto-scripts
